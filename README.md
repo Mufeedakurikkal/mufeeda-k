@@ -1,9 +1,10 @@
 # 👩‍💻 About Me
-Hi, I'm Mufeeda. k, I love coding and building web applications.
+Hi there,
+I'm Mufeeda, and I love coding, building web applications, and exploring cybersecurity. I'm passionate about creating secure, responsive, and user-friendly web experiences while continuously learning new technologies and security practices.
 
 ## 🛠️ Skills
-- Python | Flask | Django
-- JavaScript | Node.js | Express
+- Python | Django
+- JavaScript | Node.js 
 - Html | css
 - MongoDB | MySQL
 - Git & GitHub
