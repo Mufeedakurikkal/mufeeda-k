@@ -8,6 +8,7 @@ I'm Mufeeda, and I love coding, building web applications, and exploring cyberse
 - Html | css
 - MongoDB | MySQL
 - Git & GitHub
+- Cybersecurity
 
 ## 🚀 Projects
 - [Aystore E-commerce Website](https://github.com/mufeeda-k/aystore)  
